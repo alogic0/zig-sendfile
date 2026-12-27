@@ -1,0 +1,8 @@
+.{
+    .name = .zig_sendfile_bench,
+    .version = "0.0.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x3b61811f288f467f,
+    .paths = .{""},
+    .dependencies = .{ .zig_sendfile = .{ .path = ".." } },
+}
